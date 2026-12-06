@@ -2,9 +2,10 @@
 
 AstroBox V2 插件，面向小米手环 11 标准版（固件 `4.100.179`）。插件内置影律快应用 RPK、配套 Canopus 原生模块、影律专用 QAIC 网桥和 CanopusConnect 歌曲直传。
 
-- 插件版本：`1.0.9`
+- 插件版本：`1.0.10`
 - API Level：4（WASI 3）
-- 内置：影律 RPK `2.0.48`、Canopus 模块 `0.1.14`
+- 内置：影律 RPK `2.0.49`、Canopus 模块 `0.1.15`
+- 影律包身份：`app.kageoto.watch.mi`（不复用方圆表 `app.kageoto.watch`）
 
 ## 安装前准备
 
